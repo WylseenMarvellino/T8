@@ -1,0 +1,114 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(135deg, #009688, #4CAF50);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4em;
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 1em;
+}
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.card {
+  background: #fdfdfd;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #009688; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #009688;
+  border-bottom: 2px dashed #009688;
+  padding-bottom: 6px;
+  font-size: 1.2em;
+}
+
+.skill {
+  margin: 12px 0;
+}
+
+.skill-name {
+  font-weight: 600;
+  font-size: 0.95em;
+}
+
+.skill-bar {
+  background: #eee;
+  height: 10px;
+  border-radius: 6px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  background: linear-gradient(90deg, #009688, #4CAF50);
+  height: 100%;
+  width: 0;
+  transition: width 1s;
+  border-radius: 6px;
+}
+
+.projects .project {
+  margin-bottom: 15px;
+  padding: 15px;
+  border: 2px solid #009688;
+  border-radius: 12px;
+  background: #fafafa;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.projects .project:hover {
+  background: #f0f0f0;
+  transform: translateY(-4px);
+}
+
+footer {
+  text-align: center;
+  padding: 18px 0;
+  background: linear-gradient(90deg, #009688, #4CAF50);
+  color: white;
+  margin-top: 40px;
+  border-radius: 15px 15px 0 0;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+
+
+  border: 1.5px solid #d9e2dc; 
+}
+
+.card:hover {
+  border-color: #a7c7b7;  
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
